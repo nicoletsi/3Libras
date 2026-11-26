@@ -4,8 +4,28 @@
   const PROGRESS_KEY = "3libras-progress";
   const SETTINGS_KEY = "3libras-settings";
   const ACTIVITIES = [
-    "internet", "navegador", "site", "link", "download", "privacidade", "aplicativo",
-    "loja", "entrega", "promocao"
+    // Tecnologia
+    "internet",
+    "navegador",
+    "site",
+    "link",
+    "download",
+    "privacidade",
+    "aplicativo",
+
+    // Segurança Digital
+    "dados-pessoais",
+    "golpe-digital",
+    "link-suspeito",
+    "phishing",
+    "privacidade-digital",
+    "seguranca-digital",
+    "senha-segura",
+
+    // Simulações
+    "loja",
+    "entrega",
+    "promocao"
   ];
 
   function readStorage(key, fallback) {

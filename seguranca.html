@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,25 +10,260 @@
   <script src="js/main.js" defer></script>
   <script src="js/seguranca.js" defer></script>
 </head>
+
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="3 Libras — página inicial"><span class="brand-mark" aria-hidden="true">3</span><span><strong>3 Libras</strong><small>Conexão, Segurança e Tecnologia</small></span></a>
-    <nav class="main-nav" aria-label="Navegação principal"><a href="index.html">Início</a><a href="tecnologia.html">Tecnologia</a><a href="seguranca.html" aria-current="page">Segurança Digital</a><a href="quiz.html">Quiz</a></nav>
-    <div class="access-tools" aria-label="Acessibilidade"><span class="tool-label">Texto</span><button type="button" class="icon-button" data-font="decrease" aria-label="Diminuir tamanho das letras">A−</button><button type="button" class="icon-button" data-font="increase" aria-label="Aumentar tamanho das letras">A+</button><button type="button" class="contrast-button" data-contrast aria-pressed="false">Alto contraste</button></div>
+    <a class="brand" href="index.html" aria-label="3 Libras — página inicial"><img class="brand-logo"
+        src="img/logo-3libras.png.png" alt="Logo 3 Libras" /><span><strong>3 Libras</strong><small>Conexão, Segurança e
+          Tecnologia</small></span></a>
+    <nav class="main-nav" aria-label="Navegação principal"><a href="index.html">Início</a><a
+        href="tecnologia.html">Tecnologia</a><a href="seguranca.html" aria-current="page">Segurança Digital</a><a
+        href="quiz.html">Quiz</a></nav>
+    <div class="access-tools" aria-label="Acessibilidade"><span class="tool-label">Texto</span><button type="button"
+        class="icon-button" data-font="decrease" aria-label="Diminuir tamanho das letras">A−</button><button
+        type="button" class="icon-button" data-font="increase"
+        aria-label="Aumentar tamanho das letras">A+</button><button type="button" class="contrast-button" data-contrast
+        aria-pressed="false">Alto contraste</button></div>
   </header>
   <main id="conteudo" class="content-width page-content">
-    <div class="page-heading"><p class="eyebrow">Pense antes de clicar</p><h1>Segurança Digital</h1><p class="lead">Leia cada situação fictícia e escolha o que você faria. Errar faz parte do aprendizado — você pode tentar quantas vezes quiser.</p></div>
+    <div class="page-heading">
+      <p class="eyebrow">Pense antes de clicar</p>
+      <h1>Segurança Digital</h1>
+      <p class="lead">Leia cada situação fictícia e escolha o que você faria. Errar faz parte do aprendizado — você pode
+        tentar quantas vezes quiser.</p>
+    </div>
     <section class="progress-panel" data-progress aria-label="Seu progresso" aria-live="polite"></section>
     <div class="scenario-grid" data-scenario-list>
-      <button class="scenario-choice" type="button" data-open-scenario="loja"><span class="scenario-number">01</span><span><strong>Loja virtual falsa</strong><small>Uma oferta chama sua atenção em uma loja que você não conhece.</small></span><span aria-hidden="true">→</span></button>
-      <button class="scenario-choice" type="button" data-open-scenario="entrega"><span class="scenario-number">02</span><span><strong>Mensagem sobre entrega</strong><small>Chega um aviso inesperado dizendo que sua encomenda está parada.</small></span><span aria-hidden="true">→</span></button>
-      <button class="scenario-choice" type="button" data-open-scenario="promocao"><span class="scenario-number">03</span><span><strong>Promoção suspeita</strong><small>Uma mensagem promete um prêmio e pede que você aja rápido.</small></span><span aria-hidden="true">→</span></button>
+      <button class="scenario-choice" type="button" data-open-scenario="loja"><span
+          class="scenario-number">01</span><span><strong>Loja virtual falsa</strong><small>Uma oferta chama sua atenção
+            em uma loja que você não conhece.</small></span><span aria-hidden="true">→</span></button>
+      <button class="scenario-choice" type="button" data-open-scenario="entrega"><span
+          class="scenario-number">02</span><span><strong>Mensagem sobre entrega</strong><small>Chega um aviso inesperado
+            dizendo que sua encomenda está parada.</small></span><span aria-hidden="true">→</span></button>
+      <button class="scenario-choice" type="button" data-open-scenario="promocao"><span
+          class="scenario-number">03</span><span><strong>Promoção suspeita</strong><small>Uma mensagem promete um prêmio
+            e pede que você aja rápido.</small></span><span aria-hidden="true">→</span></button>
     </div>
     <section class="simulation-panel" data-simulation hidden aria-live="polite"></section>
-    <section class="libras-placeholder libras-wide"><strong>Vídeo em Libras sobre segurança digital</strong><span>Espaço reservado para incorporar um material confiável selecionado posteriormente.</span></section>
+    <section class="term-grid" aria-label="Conceitos de segurança digital">
+
+      <!-- 1. Segurança digital -->
+      <article class="term-card" data-term>
+        <div class="term-illustration"><strong>01</strong></div>
+        <h2>Segurança digital</h2>
+        <p>Segurança digital é o cuidado que devemos ter ao usar a internet, celulares e computadores para proteger
+          nossas informações e evitar golpes, vírus e pessoas mal-intencionadas.</p>
+
+        <div class="libras-video">
+          <strong>Vídeo em Libras</strong>
+          <video controls preload="metadata">
+            <source src="videos/seguran%C3%A7a%20digital.mp4" type="video/mp4">
+            Seu navegador não conseguiu reproduzir este vídeo.
+          </video>
+        </div>
+
+        <button type="button" class="button button-secondary button-small" data-explain aria-expanded="false">Ainda tem
+          dúvidas?</button>
+        <div class="extra-explanation" hidden>
+          <p>É como trancar a porta de casa para proteger o que é nosso. Na internet, também precisamos tomar cuidados
+            para proteger nossas informações.</p>
+          <div class="check-question" data-question="seguranca-digital">
+            <strong>Devemos ter cuidado ao usar a internet?</strong>
+            <label><input type="radio" name="seguranca-digital" value="yes"> Sim</label>
+            <label><input type="radio" name="seguranca-digital" value="no"> Não</label>
+            <button type="button" class="button button-primary button-small" data-check>Conferir resposta</button>
+            <p class="answer-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Dados pessoais -->
+      <article class="term-card" data-term>
+        <div class="term-illustration"><strong>02</strong></div>
+        <h2>Dados pessoais</h2>
+        <p>Dados pessoais são informações que identificam uma pessoa, como nome, endereço, telefone, CPF e fotos.</p>
+
+        <div class="libras-video">
+          <strong>Vídeo em Libras</strong>
+          <video controls preload="metadata">
+            <source src="videos/dados%20pessoais.mp4" type="video/mp4">
+            Seu navegador não conseguiu reproduzir este vídeo.
+          </video>
+        </div>
+
+        <button type="button" class="button button-secondary button-small" data-explain aria-expanded="false">Ainda tem
+          dúvidas?</button>
+        <div class="extra-explanation" hidden>
+          <p>São informações sobre você. É como seus documentos: não devemos entregar para qualquer pessoa. Na internet,
+            também precisamos ter cuidado ao compartilhar esses dados.</p>
+          <div class="check-question" data-question="dados-pessoais">
+            <strong>Nome, endereço e telefone são dados pessoais?</strong>
+            <label><input type="radio" name="dados-pessoais" value="yes"> Sim</label>
+            <label><input type="radio" name="dados-pessoais" value="no"> Não</label>
+            <button type="button" class="button button-primary button-small" data-check>Conferir resposta</button>
+            <p class="answer-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Privacidade digital -->
+      <article class="term-card" data-term>
+        <div class="term-illustration"><strong>03</strong></div>
+        <h2>Privacidade digital</h2>
+        <p>Privacidade digital é o cuidado com as informações pessoais que compartilhamos na internet, como nome,
+          endereço, telefone, fotos e senhas.</p>
+
+        <div class="libras-video">
+          <strong>Vídeo em Libras</strong>
+          <video controls preload="metadata">
+            <source src="videos/privacidade%20digital.mp4" type="video/mp4">
+            Seu navegador não conseguiu reproduzir este vídeo.
+          </video>
+        </div>
+
+        <button type="button" class="button button-secondary button-small" data-explain aria-expanded="false">Ainda tem
+          dúvidas?</button>
+        <div class="extra-explanation" hidden>
+          <p>É como guardar documentos importantes em um lugar seguro, evitando que outras pessoas tenham acesso sem sua
+            permissão.</p>
+          <div class="check-question" data-question="privacidade-digital">
+            <strong>Devemos proteger nossas informações pessoais na internet?</strong>
+            <label><input type="radio" name="privacidade-digital" value="yes"> Sim</label>
+            <label><input type="radio" name="privacidade-digital" value="no"> Não</label>
+            <button type="button" class="button button-primary button-small" data-check>Conferir resposta</button>
+            <p class="answer-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Senha segura -->
+      <article class="term-card" data-term>
+        <div class="term-illustration"><strong>04</strong></div>
+        <h2>Senha segura</h2>
+        <p>Senha segura é uma senha difícil de descobrir, criada para proteger suas contas e informações pessoais. Evite
+          usar datas de nascimento, nomes ou sequências fáceis, como 123456.</p>
+
+        <div class="libras-video">
+          <strong>Vídeo em Libras</strong>
+          <video controls preload="metadata">
+            <source src="videos/senha%20segura.mp4" type="video/mp4">
+            Seu navegador não conseguiu reproduzir este vídeo.
+          </video>
+        </div>
+
+        <button type="button" class="button button-secondary button-small" data-explain aria-expanded="false">Ainda tem
+          dúvidas?</button>
+        <div class="extra-explanation" hidden>
+          <p>É como uma chave forte que protege a porta da sua casa. Uma senha difícil de adivinhar ajuda a impedir que
+            outras pessoas entrem na sua conta.</p>
+          <div class="check-question" data-question="senha-segura">
+            <strong>Uma senha deve ser difícil de descobrir?</strong>
+            <label><input type="radio" name="senha-segura" value="yes"> Sim</label>
+            <label><input type="radio" name="senha-segura" value="no"> Não</label>
+            <button type="button" class="button button-primary button-small" data-check>Conferir resposta</button>
+            <p class="answer-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. Golpe digital -->
+      <article class="term-card" data-term>
+        <div class="term-illustration"><strong>05</strong></div>
+        <h2>Golpe digital</h2>
+        <p>Golpe digital é uma tentativa de enganar alguém pela internet para conseguir dinheiro, informações pessoais
+          ou acesso a contas.</p>
+
+        <div class="libras-video">
+          <strong>Vídeo em Libras</strong>
+          <video controls preload="metadata">
+            <source src="videos/golpe%20digital.mp4" type="video/mp4">
+            Seu navegador não conseguiu reproduzir este vídeo.
+          </video>
+        </div>
+
+        <button type="button" class="button button-secondary button-small" data-explain aria-expanded="false">Ainda tem
+          dúvidas?</button>
+        <div class="extra-explanation" hidden>
+          <p>É como alguém fingir ser outra pessoa para ganhar sua confiança e enganar você. Isso pode acontecer por
+            mensagens, sites falsos, ligações ou promoções.</p>
+          <div class="check-question" data-question="golpe-digital">
+            <strong>Um golpe digital pode tentar roubar seu dinheiro?</strong>
+            <label><input type="radio" name="golpe-digital" value="yes"> Sim</label>
+            <label><input type="radio" name="golpe-digital" value="no"> Não</label>
+            <button type="button" class="button button-primary button-small" data-check>Conferir resposta</button>
+            <p class="answer-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. Phishing -->
+      <article class="term-card" data-term>
+        <div class="term-illustration"><strong>06</strong></div>
+        <h2>Phishing</h2>
+        <p>Phishing é uma tentativa de enganar uma pessoa por mensagens, e-mails ou páginas falsas para conseguir senhas
+          e informações pessoais.</p>
+
+        <div class="libras-video">
+          <strong>Vídeo em Libras</strong>
+          <video controls preload="metadata">
+            <source src="videos/phishing.mp4" type="video/mp4">
+            Seu navegador não conseguiu reproduzir este vídeo.
+          </video>
+        </div>
+
+        <button type="button" class="button button-secondary button-small" data-explain aria-expanded="false">Ainda tem
+          dúvidas?</button>
+        <div class="extra-explanation" hidden>
+          <p>É como receber uma mensagem que parece ser de um banco, mas foi enviada por alguém tentando enganar você. A
+            mensagem pode pedir sua senha ou direcionar para um site falso.</p>
+          <div class="check-question" data-question="phishing">
+            <strong>Uma mensagem falsa pode tentar roubar sua senha?</strong>
+            <label><input type="radio" name="phishing" value="yes"> Sim</label>
+            <label><input type="radio" name="phishing" value="no"> Não</label>
+            <button type="button" class="button button-primary button-small" data-check>Conferir resposta</button>
+            <p class="answer-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. Link suspeito -->
+      <article class="term-card" data-term>
+        <div class="term-illustration"><strong>07</strong></div>
+        <h2>Link suspeito</h2>
+        <p>Link suspeito é um endereço recebido por mensagem ou encontrado na internet que pode levar a um site falso ou
+          perigoso.</p>
+
+        <div class="libras-video">
+          <strong>Vídeo em Libras</strong>
+          <video controls preload="metadata">
+            <source src="videos/link%20suspeito.mp4" type="video/mp4">
+            Seu navegador não conseguiu reproduzir este vídeo.
+          </video>
+        </div>
+
+        <button type="button" class="button button-secondary button-small" data-explain aria-expanded="false">Ainda tem
+          dúvidas?</button>
+        <div class="extra-explanation" hidden>
+          <p>É como uma placa que aponta para um lugar desconhecido. Antes de entrar, confira se o endereço é confiável.
+            Não clique em links inesperados ou que prometem vantagens boas demais.</p>
+          <div class="check-question" data-question="link-suspeito">
+            <strong>Devemos verificar um link antes de clicar?</strong>
+            <label><input type="radio" name="link-suspeito" value="yes"> Sim</label>
+            <label><input type="radio" name="link-suspeito" value="no"> Não</label>
+            <button type="button" class="button button-primary button-small" data-check>Conferir resposta</button>
+            <p class="answer-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </article>
+
+    </section>
     <p class="page-next"><a class="button button-primary" href="quiz.html">Testar o que aprendi</a></p>
   </main>
-  <footer class="site-footer"><p>3 Libras — Conexão, Segurança e Tecnologia</p><p>Nunca informe senhas ou dados pessoais em resposta a mensagens inesperadas.</p></footer>
+  <footer class="site-footer">
+    <p>3 Libras — Conexão, Segurança e Tecnologia</p>
+    <p>Nunca informe senhas ou dados pessoais em resposta a mensagens inesperadas.</p>
+  </footer>
 </body>
+
 </html>
